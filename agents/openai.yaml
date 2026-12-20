@@ -1,0 +1,3 @@
+interface:
+  display_name: "Build Verify Release"
+  short_description: "Build software with acceptance checks and release evidence"
