@@ -17,7 +17,7 @@ The cat chef cooks and sells a dish during the day, gathers ingredients and defe
 
 ## Evidence
 
-- 23 Node.js rule tests passed.
+- The iOS release source passed 23 Node.js rule tests. The separately published web demo contains an earlier 17-test suite; both suites cover the core cooking and night loop.
 - Five deliberately planted faults caused the relevant tests to fail: lost warehouse deposit, bell without day progression, broken combo damage, stuck lantern equipment, and retained loot on retry.
 - Playwright completed the three-day browser campaign.
 - iPhone 17 Pro and 17 Pro Max simulator UI checks covered cooking, sale, equipment, night transition, pause, achievements, and save restoration. Physical iPhone thermal behavior, performance, and haptics were not verified.

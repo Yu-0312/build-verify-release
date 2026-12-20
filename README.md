@@ -6,11 +6,10 @@ This is an independent workflow inspired in part by [Garry Tan's description of 
 
 ## Install in Codex
 
-Clone this repository and copy it into your local skills directory:
+Clone this repository into your local skills directory:
 
 ```sh
-git clone https://github.com/Yu-0312/build-verify-release.git
-cp -R build-verify-release ~/.codex/skills/build-verify-release
+git clone https://github.com/Yu-0312/build-verify-release.git ~/.codex/skills/build-verify-release
 ```
 
 Then ask Codex to use `$build-verify-release` on a game or app project. The skill also remains available for automatic selection when its description fits the task.
